@@ -1,0 +1,15 @@
+{
+  "id": "siliconflow-balance",
+  "name": "硅基流动余额",
+  "version": "1.2.0",
+  "description": "在 QQ 里查询硅基流动余额；低于阈值自动向指定群或人发收款码求充值；被要求充值时发收款码；到账后道谢；每个聊天每天最多主动触发 3 次。",
+  "category": "tool",
+  "tags": ["硅基流动", "余额", "充值", "提醒"],
+  "platforms": ["qq"],
+  "author": "ALLnight",
+  "license": "MIT",
+  "api": 1,
+  "minPluginVersion": "1.2.0",
+  "requires": [],
+  "capabilities": ["network", "filesystem", "plugin-config"]
+}
